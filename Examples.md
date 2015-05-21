@@ -1,6 +1,3 @@
-# Few examples
-Please find below few examples of the output of json-diff lib.
-
 ## Flat json example
 Left JSON
 ```json
